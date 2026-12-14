@@ -3,7 +3,7 @@ dieg0sanches
 
 # Olá, eu sou Diego Sanches 👋
 
-💻 Cientista de Dados Junior.
+💻 Administrador de Empresas Senior / Cientista de Dados Junior.
 
 📍 São Paulo - SP Capital / Brasil
 
